@@ -1,0 +1,7 @@
+build/
+Desktop-Debug/
+Desktop-Release/
+*.o
+*.exe
+*.pro.user
+*.db
